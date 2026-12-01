@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="Rob Cass: aeronautical engineer turned software lead">
+  <defs>
+    <linearGradient id="flow" gradientUnits="userSpaceOnUse" x1="560" y1="0" x2="1180" y2="0">
+      <stop offset="0" stop-color="#b45309" stop-opacity="0"/>
+      <stop offset="0.45" stop-color="#b45309" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#b45309" stop-opacity="0.2"/>
+    </linearGradient>
+    <clipPath id="card"><rect x="0.5" y="0.5" width="1199" height="259" rx="18"/></clipPath>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="1199" height="259" rx="18" fill="#fafaf9" stroke="#e7e5e4"/>
+
+  <g clip-path="url(#card)" fill="none" stroke="url(#flow)" stroke-width="1.6" stroke-linecap="round">
+    <path d="M560 34 C 740 34, 840 28, 925 28 S 1090 34, 1200 36"/>
+    <path d="M560 58 C 740 58, 835 46, 920 46 S 1085 58, 1200 62"/>
+    <path d="M560 82 C 740 82, 830 64, 915 64 S 1080 84, 1200 90"/>
+    <path d="M560 106 C 740 106, 800 84, 900 80 S 1075 108, 1200 118"/>
+    <path d="M560 136 C 700 136, 770 134, 818 131"/>
+    <path d="M560 164 C 740 164, 840 158, 930 160 S 1085 168, 1200 174"/>
+    <path d="M560 190 C 740 190, 840 188, 930 190 S 1085 194, 1200 198"/>
+    <path d="M560 216 C 740 216, 840 216, 930 217 S 1085 220, 1200 222"/>
+    <path d="M1066 150 C 1100 156, 1140 160, 1200 164" stroke-dasharray="2 6" stroke="#b45309" stroke-opacity="0.5"/>
+  </g>
+
+  <g transform="rotate(7 945 135)">
+    <path d="M825 135 C 825 116, 865 101, 925 100 C 995 99, 1048 120, 1070 136 C 1040 139, 985 143, 925 144 C 868 145, 825 148, 825 135 Z"
+          fill="#f4f4f5" stroke="#a1a1aa" stroke-width="1.5"/>
+  </g>
+
+  <g font-family="Geist, Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="64" y="112" font-size="60" font-weight="650" fill="#18181b" letter-spacing="-1.2">Rob Cass</text>
+    <text x="66" y="154" font-size="22" fill="#52525b">Aeronautical engineer turned software lead.</text>
+    <text x="66" y="200" font-size="15" fill="#b45309" letter-spacing="0.6"
+          font-family="'Geist Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">flutter · next.js · typescript · rust</text>
+  </g>
+</svg>
