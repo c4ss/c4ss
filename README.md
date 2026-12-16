@@ -13,7 +13,7 @@ I ship production apps in Flutter and Next.js, and I'm building an open-source C
 
 ### Selected work
 
-- **[rcfd](https://github.com/c4ss/rcfd)**: clean-room finite-volume CFD with a CLI solver, sliding-mesh rotor–stator transients and an MCP server, so an AI assistant can run the simulations. Early-stage and <!-- stats:rcfd:start -->7,595 commits<!-- stats:rcfd:end --> in. [Quick start →](https://github.com/c4ss/rcfd/tree/HEAD/docs/tutorials)
+- **[rcfd](https://github.com/c4ss/rcfd)**: clean-room finite-volume CFD with a CLI solver, sliding-mesh rotor–stator transients and an MCP server, so an AI assistant can run the simulations. Early-stage and <!-- stats:rcfd:start -->7,629 commits<!-- stats:rcfd:end --> in. [Quick start →](https://github.com/c4ss/rcfd/tree/HEAD/docs/tutorials)
 
 ### Stack
 
@@ -22,9 +22,9 @@ I ship production apps in Flutter and Next.js, and I'm building an open-source C
 ### Latest
 
 <!-- recent:start -->
-- **[rcfd](https://github.com/c4ss/rcfd)**: [Ledger and generated pages after the merge of 600f78d1](https://github.com/c4ss/rcfd/commit/c7260ba40857bd60d4c9efaee331f4a3ce207dfe) · 5 Dec 2026
-- **[rcfd](https://github.com/c4ss/rcfd)**: [ADR 1094 addenda 1 and 2: npm test 977 passed, 1 failed (runs.spec G7), parti…](https://github.com/c4ss/rcfd/commit/d6a1a3f61cf816fd080e00234ba6e946dac08df8) · 5 Dec 2026
-- **[rcfd](https://github.com/c4ss/rcfd)**: [Record F-1033, F-1158 and F-1159 done](https://github.com/c4ss/rcfd/commit/c90a241fbb84b7d3861f8ebb0920825f3bd1e4b2) · 5 Dec 2026
+- **[rcfd](https://github.com/c4ss/rcfd)**: [Ledger and generated pages after the merge of fa6103d5](https://github.com/c4ss/rcfd/commit/bb5f0fecc7a3b7975396cbf4043d3b93ebfdc3ba) · 16 Dec 2026
+- **[rcfd](https://github.com/c4ss/rcfd)**: [ADR 1141: the maintainer's answer on the Linux list; briefs of F-1191's first…](https://github.com/c4ss/rcfd/commit/aa02d0922693083955082d17e06948f0acf346e3) · 16 Dec 2026
+- **[rcfd](https://github.com/c4ss/rcfd)**: [ADR 1141: the Linux gate's failures against records taken on Windows, a scopi…](https://github.com/c4ss/rcfd/commit/90c8ad5829fd5148f0b0c32601997c9ba5021f48) · 16 Dec 2026
 <!-- recent:end -->
 
 <sub>Rebuilt daily from my public repos by a [GitHub Action](.github/workflows/refresh-readme.yml).</sub>
