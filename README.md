@@ -13,7 +13,7 @@ I ship production apps in Flutter and Next.js, and I'm building an open-source C
 
 ### Selected work
 
-- **[rcfd](https://github.com/c4ss/rcfd)**: clean-room finite-volume CFD with a CLI solver, sliding-mesh rotor–stator transients and an MCP server, so an AI assistant can run the simulations. Early-stage and <!-- stats:rcfd:start -->7,629 commits<!-- stats:rcfd:end --> in. [Quick start →](https://github.com/c4ss/rcfd/tree/HEAD/docs/tutorials)
+- **[rcfd](https://github.com/c4ss/rcfd)**: clean-room finite-volume CFD with a CLI solver, sliding-mesh rotor–stator transients and an MCP server, so an AI assistant can run the simulations. Early-stage and <!-- stats:rcfd:start -->8,323 commits<!-- stats:rcfd:end --> in. [Quick start →](https://github.com/c4ss/rcfd/tree/HEAD/docs/tutorials)
 
 ### Stack
 
@@ -22,9 +22,9 @@ I ship production apps in Flutter and Next.js, and I'm building an open-source C
 ### Latest
 
 <!-- recent:start -->
-- **[rcfd](https://github.com/c4ss/rcfd)**: [Ledger and generated pages after the merge of fa6103d5](https://github.com/c4ss/rcfd/commit/bb5f0fecc7a3b7975396cbf4043d3b93ebfdc3ba) · 16 Dec 2026
-- **[rcfd](https://github.com/c4ss/rcfd)**: [ADR 1141: the maintainer's answer on the Linux list; briefs of F-1191's first…](https://github.com/c4ss/rcfd/commit/aa02d0922693083955082d17e06948f0acf346e3) · 16 Dec 2026
-- **[rcfd](https://github.com/c4ss/rcfd)**: [ADR 1141: the Linux gate's failures against records taken on Windows, a scopi…](https://github.com/c4ss/rcfd/commit/90c8ad5829fd5148f0b0c32601997c9ba5021f48) · 16 Dec 2026
+- **[rcfd](https://github.com/c4ss/rcfd)**: [Ledger and generated pages after the merge of e2507a35](https://github.com/c4ss/rcfd/commit/d027a269d339fd8a7216fb3e847298809a1c63b1) · 17 Dec 2026
+- **[rcfd](https://github.com/c4ss/rcfd)**: [F-1186 test d1b: action version pins are not part of the compared gate plan (…](https://github.com/c4ss/rcfd/commit/f4b2eef0dc6030c95159a958da75966d5594f432) · 17 Dec 2026
+- **[rcfd](https://github.com/c4ss/rcfd)**: [Lead: brief reading list for F-1066, brief citation for ADR 1232, generated p…](https://github.com/c4ss/rcfd/commit/ef37566671d1e678683f25cd5e83dc3a34e3fa2c) · 17 Dec 2026
 <!-- recent:end -->
 
 <sub>Rebuilt daily from my public repos by a [GitHub Action](.github/workflows/refresh-readme.yml).</sub>
