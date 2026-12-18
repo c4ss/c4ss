@@ -13,7 +13,7 @@ I ship production apps in Flutter and Next.js, and I'm building an open-source C
 
 ### Selected work
 
-- **[rcfd](https://github.com/c4ss/rcfd)**: clean-room finite-volume CFD with a CLI solver, sliding-mesh rotor–stator transients and an MCP server, so an AI assistant can run the simulations. Early-stage and <!-- stats:rcfd:start -->8,323 commits<!-- stats:rcfd:end --> in. [Quick start →](https://github.com/c4ss/rcfd/tree/HEAD/docs/tutorials)
+- **[rcfd](https://github.com/c4ss/rcfd)**: clean-room finite-volume CFD with a CLI solver, sliding-mesh rotor–stator transients and an MCP server, so an AI assistant can run the simulations. Early-stage and <!-- stats:rcfd:start -->8,513 commits<!-- stats:rcfd:end --> in. [Quick start →](https://github.com/c4ss/rcfd/tree/HEAD/docs/tutorials)
 
 ### Stack
 
@@ -22,9 +22,9 @@ I ship production apps in Flutter and Next.js, and I'm building an open-source C
 ### Latest
 
 <!-- recent:start -->
-- **[rcfd](https://github.com/c4ss/rcfd)**: [Ledger and generated pages after the merge of e2507a35](https://github.com/c4ss/rcfd/commit/d027a269d339fd8a7216fb3e847298809a1c63b1) · 17 Dec 2026
-- **[rcfd](https://github.com/c4ss/rcfd)**: [F-1186 test d1b: action version pins are not part of the compared gate plan (…](https://github.com/c4ss/rcfd/commit/f4b2eef0dc6030c95159a958da75966d5594f432) · 17 Dec 2026
-- **[rcfd](https://github.com/c4ss/rcfd)**: [Lead: brief reading list for F-1066, brief citation for ADR 1232, generated p…](https://github.com/c4ss/rcfd/commit/ef37566671d1e678683f25cd5e83dc3a34e3fa2c) · 17 Dec 2026
+- **[rcfd](https://github.com/c4ss/rcfd)**: [Ledger and generated pages after the merge of 10d5f759](https://github.com/c4ss/rcfd/commit/68a452745b0876b7e362f87023c1c6935a740b7c) · 18 Dec 2026
+- **[rcfd](https://github.com/c4ss/rcfd)**: [Generated pages for batch 9](https://github.com/c4ss/rcfd/commit/2a975096f95592791996f94e66e980126e432e5e) · 18 Dec 2026
+- **[rcfd](https://github.com/c4ss/rcfd)**: [CI: a Studio skip whose reason begins with an ADR number is a registered reco…](https://github.com/c4ss/rcfd/commit/3d8c69bb94c085e89cfa6699cb46dd9741b6e3f5) · 18 Dec 2026
 <!-- recent:end -->
 
 <sub>Rebuilt daily from my public repos by a [GitHub Action](.github/workflows/refresh-readme.yml).</sub>
