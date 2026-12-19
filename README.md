@@ -13,7 +13,7 @@ I ship production apps in Flutter and Next.js, and I'm building an open-source C
 
 ### Selected work
 
-- **[rcfd](https://github.com/c4ss/rcfd)**: clean-room finite-volume CFD with a CLI solver, sliding-mesh rotor–stator transients and an MCP server, so an AI assistant can run the simulations. Early-stage and <!-- stats:rcfd:start -->8,513 commits<!-- stats:rcfd:end --> in. [Quick start →](https://github.com/c4ss/rcfd/tree/HEAD/docs/tutorials)
+- **[rcfd](https://github.com/c4ss/rcfd)**: clean-room finite-volume CFD with a CLI solver, sliding-mesh rotor–stator transients and an MCP server, so an AI assistant can run the simulations. Early-stage and <!-- stats:rcfd:start -->8,567 commits<!-- stats:rcfd:end --> in. [Quick start →](https://github.com/c4ss/rcfd/tree/HEAD/docs/tutorials)
 
 ### Stack
 
@@ -22,9 +22,9 @@ I ship production apps in Flutter and Next.js, and I'm building an open-source C
 ### Latest
 
 <!-- recent:start -->
-- **[rcfd](https://github.com/c4ss/rcfd)**: [Ledger and generated pages after the merge of 10d5f759](https://github.com/c4ss/rcfd/commit/68a452745b0876b7e362f87023c1c6935a740b7c) · 18 Dec 2026
-- **[rcfd](https://github.com/c4ss/rcfd)**: [Generated pages for batch 9](https://github.com/c4ss/rcfd/commit/2a975096f95592791996f94e66e980126e432e5e) · 18 Dec 2026
-- **[rcfd](https://github.com/c4ss/rcfd)**: [CI: a Studio skip whose reason begins with an ADR number is a registered reco…](https://github.com/c4ss/rcfd/commit/3d8c69bb94c085e89cfa6699cb46dd9741b6e3f5) · 18 Dec 2026
+- **[rcfd](https://github.com/c4ss/rcfd)**: [Ledger and generated pages after the merge of d20959cf](https://github.com/c4ss/rcfd/commit/51ed74d307e98bfced1b6384fae629e8f380fe10) · 18 Dec 2026
+- **[rcfd](https://github.com/c4ss/rcfd)**: [Studio: regenerate archivo.css for @fontsource/archivo 5.3.1 (version comment…](https://github.com/c4ss/rcfd/commit/440e0d19d884d5364f95532112edd892ccf10243) · 18 Dec 2026
+- **[rcfd](https://github.com/c4ss/rcfd)**: [Roadmap pages and categories for batch 10](https://github.com/c4ss/rcfd/commit/76ddc1f731cd1a95ea2613bfdf7af59f00afe72a) · 18 Dec 2026
 <!-- recent:end -->
 
 <sub>Rebuilt daily from my public repos by a [GitHub Action](.github/workflows/refresh-readme.yml).</sub>
