@@ -13,7 +13,7 @@ I ship production apps in Flutter and Next.js, and I'm building an open-source C
 
 ### Selected work
 
-- **[rcfd](https://github.com/c4ss/rcfd)**: clean-room finite-volume CFD with a CLI solver, sliding-mesh rotor–stator transients and an MCP server, so an AI assistant can run the simulations. Early-stage and <!-- stats:rcfd:start -->8,567 commits<!-- stats:rcfd:end --> in. [Quick start →](https://github.com/c4ss/rcfd/tree/HEAD/docs/tutorials)
+- **[rcfd](https://github.com/c4ss/rcfd)**: clean-room finite-volume CFD with a CLI solver, sliding-mesh rotor–stator transients and an MCP server, so an AI assistant can run the simulations. Early-stage and <!-- stats:rcfd:start -->8,619 commits<!-- stats:rcfd:end --> in. [Quick start →](https://github.com/c4ss/rcfd/tree/HEAD/docs/tutorials)
 
 ### Stack
 
@@ -22,9 +22,9 @@ I ship production apps in Flutter and Next.js, and I'm building an open-source C
 ### Latest
 
 <!-- recent:start -->
-- **[rcfd](https://github.com/c4ss/rcfd)**: [Ledger and generated pages after the merge of d20959cf](https://github.com/c4ss/rcfd/commit/51ed74d307e98bfced1b6384fae629e8f380fe10) · 18 Dec 2026
-- **[rcfd](https://github.com/c4ss/rcfd)**: [Studio: regenerate archivo.css for @fontsource/archivo 5.3.1 (version comment…](https://github.com/c4ss/rcfd/commit/440e0d19d884d5364f95532112edd892ccf10243) · 18 Dec 2026
-- **[rcfd](https://github.com/c4ss/rcfd)**: [Roadmap pages and categories for batch 10](https://github.com/c4ss/rcfd/commit/76ddc1f731cd1a95ea2613bfdf7af59f00afe72a) · 18 Dec 2026
+- **[rcfd](https://github.com/c4ss/rcfd)**: [Ledger and generated pages after the merge of a3ba08c1](https://github.com/c4ss/rcfd/commit/d265e05c02a5adf286a2d89c896ece361ba39b66) · 19 Dec 2026
+- **[rcfd](https://github.com/c4ss/rcfd)**: [Roadmap pages and categories for batch 11](https://github.com/c4ss/rcfd/commit/0905e8940459c4784aea1f1be208eb3d70372bc3) · 19 Dec 2026
+- **[rcfd](https://github.com/c4ss/rcfd)**: [Roadmap: apply proposal 1240-F-1196](https://github.com/c4ss/rcfd/commit/6a9a3263089e2fa666c67834fabf7eb16c8232ce) · 19 Dec 2026
 <!-- recent:end -->
 
 <sub>Rebuilt daily from my public repos by a [GitHub Action](.github/workflows/refresh-readme.yml).</sub>
