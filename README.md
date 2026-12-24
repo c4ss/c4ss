@@ -13,7 +13,7 @@ I ship production apps in Flutter and Next.js, and I'm building an open-source C
 
 ### Selected work
 
-- **[rcfd](https://github.com/c4ss/rcfd)**: clean-room finite-volume CFD with a CLI solver, sliding-mesh rotor–stator transients and an MCP server, so an AI assistant can run the simulations. Early-stage and <!-- stats:rcfd:start -->9,726 commits<!-- stats:rcfd:end --> in. [Quick start →](https://github.com/c4ss/rcfd/tree/HEAD/docs/tutorials)
+- **[rcfd](https://github.com/c4ss/rcfd)**: clean-room finite-volume CFD with a CLI solver, sliding-mesh rotor–stator transients and an MCP server, so an AI assistant can run the simulations. Early-stage and <!-- stats:rcfd:start -->10,004 commits<!-- stats:rcfd:end --> in. [Quick start →](https://github.com/c4ss/rcfd/tree/HEAD/docs/tutorials)
 
 ### Stack
 
@@ -22,9 +22,9 @@ I ship production apps in Flutter and Next.js, and I'm building an open-source C
 ### Latest
 
 <!-- recent:start -->
-- **[rcfd](https://github.com/c4ss/rcfd)**: [Roadmap after batches 16 and 17: thirteen items done, two partly done, ten en…](https://github.com/c4ss/rcfd/commit/9eafbf359a9fe6bd5ce891ecd217b317dde4fc5e) · 23 Dec 2026
-- **[rcfd](https://github.com/c4ss/rcfd)**: [Ledger and generated pages after the merge of aa30fe99](https://github.com/c4ss/rcfd/commit/e6cfdddd6ad9019f2653b6352fe433d64a9677e5) · 23 Dec 2026
-- **[rcfd](https://github.com/c4ss/rcfd)**: [rcfd-mesh: module list in rustfmt's order](https://github.com/c4ss/rcfd/commit/a018fda6e63f2ad11378ad60760305f2980f22ca) · 23 Dec 2026
+- **[rcfd](https://github.com/c4ss/rcfd)**: [Roadmap: outcome word in the notes of F-798 and F-1313, items back in their o…](https://github.com/c4ss/rcfd/commit/f25b912a78f8afb99cae4a51aff4b60d3b86bb98) · 23 Dec 2026
+- **[rcfd](https://github.com/c4ss/rcfd)**: [Roadmap after batches 18 and 19: twelve items done, twelve partly done, 26 en…](https://github.com/c4ss/rcfd/commit/4c135e385eed4ddd78a03e892fb76e592cae97f9) · 23 Dec 2026
+- **[rcfd](https://github.com/c4ss/rcfd)**: [Ledger and generated pages after the merge of 2567a072](https://github.com/c4ss/rcfd/commit/6a9fbc89b5097338cf624dc555637e45e8230e40) · 23 Dec 2026
 <!-- recent:end -->
 
 <sub>Rebuilt daily from my public repos by a [GitHub Action](.github/workflows/refresh-readme.yml).</sub>
