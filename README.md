@@ -13,7 +13,7 @@ I ship production apps in Flutter and Next.js, and I'm building an open-source C
 
 ### Selected work
 
-- **[rcfd](https://github.com/c4ss/rcfd)**: clean-room finite-volume CFD with a CLI solver, sliding-mesh rotor–stator transients and an MCP server, so an AI assistant can run the simulations. Early-stage and <!-- stats:rcfd:start -->10,004 commits<!-- stats:rcfd:end --> in. [Quick start →](https://github.com/c4ss/rcfd/tree/HEAD/docs/tutorials)
+- **[rcfd](https://github.com/c4ss/rcfd)**: clean-room finite-volume CFD with a CLI solver, sliding-mesh rotor–stator transients and an MCP server, so an AI assistant can run the simulations. Early-stage and <!-- stats:rcfd:start -->11,443 commits<!-- stats:rcfd:end --> in. [Quick start →](https://github.com/c4ss/rcfd/tree/HEAD/docs/tutorials)
 
 ### Stack
 
@@ -22,9 +22,9 @@ I ship production apps in Flutter and Next.js, and I'm building an open-source C
 ### Latest
 
 <!-- recent:start -->
-- **[rcfd](https://github.com/c4ss/rcfd)**: [Roadmap: outcome word in the notes of F-798 and F-1313, items back in their o…](https://github.com/c4ss/rcfd/commit/f25b912a78f8afb99cae4a51aff4b60d3b86bb98) · 23 Dec 2026
-- **[rcfd](https://github.com/c4ss/rcfd)**: [Roadmap after batches 18 and 19: twelve items done, twelve partly done, 26 en…](https://github.com/c4ss/rcfd/commit/4c135e385eed4ddd78a03e892fb76e592cae97f9) · 23 Dec 2026
-- **[rcfd](https://github.com/c4ss/rcfd)**: [Ledger and generated pages after the merge of 2567a072](https://github.com/c4ss/rcfd/commit/6a9fbc89b5097338cf624dc555637e45e8230e40) · 23 Dec 2026
+- **[rcfd](https://github.com/c4ss/rcfd)**: [Roadmap: F-1411 and F-1420 partial; F-1432 to F-1434 entered; the gap of F-1239](https://github.com/c4ss/rcfd/commit/9fb4bfe8e023f0ebbd613aba32bc49b260b79905) · 25 Dec 2026
+- **[rcfd](https://github.com/c4ss/rcfd)**: [Proposal 1544: F-1411 is partial, by the lead's ruling](https://github.com/c4ss/rcfd/commit/a91ff7fdde61ed11613a94927e5723067a58eeb6) · 25 Dec 2026
+- **[rcfd](https://github.com/c4ss/rcfd)**: [Roadmap: F-1240 done, F-1394 partial; F-1431 entered; the gap of F-1239](https://github.com/c4ss/rcfd/commit/dde6d19af577c264535c926aae45135120eac226) · 25 Dec 2026
 <!-- recent:end -->
 
 <sub>Rebuilt daily from my public repos by a [GitHub Action](.github/workflows/refresh-readme.yml).</sub>
