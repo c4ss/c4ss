@@ -13,7 +13,7 @@ I ship production apps in Flutter and Next.js, and I'm building an open-source C
 
 ### Selected work
 
-- **[rcfd](https://github.com/c4ss/rcfd)**: clean-room finite-volume CFD with a CLI solver, sliding-mesh rotor–stator transients and an MCP server, so an AI assistant can run the simulations. Early-stage and <!-- stats:rcfd:start -->11,443 commits<!-- stats:rcfd:end --> in. [Quick start →](https://github.com/c4ss/rcfd/tree/HEAD/docs/tutorials)
+- **[rcfd](https://github.com/c4ss/rcfd)**: clean-room finite-volume CFD with a CLI solver, sliding-mesh rotor–stator transients and an MCP server, so an AI assistant can run the simulations. Early-stage and <!-- stats:rcfd:start -->11,775 commits<!-- stats:rcfd:end --> in. [Quick start →](https://github.com/c4ss/rcfd/tree/HEAD/docs/tutorials)
 
 ### Stack
 
@@ -22,9 +22,9 @@ I ship production apps in Flutter and Next.js, and I'm building an open-source C
 ### Latest
 
 <!-- recent:start -->
-- **[rcfd](https://github.com/c4ss/rcfd)**: [Roadmap: F-1411 and F-1420 partial; F-1432 to F-1434 entered; the gap of F-1239](https://github.com/c4ss/rcfd/commit/9fb4bfe8e023f0ebbd613aba32bc49b260b79905) · 25 Dec 2026
-- **[rcfd](https://github.com/c4ss/rcfd)**: [Proposal 1544: F-1411 is partial, by the lead's ruling](https://github.com/c4ss/rcfd/commit/a91ff7fdde61ed11613a94927e5723067a58eeb6) · 25 Dec 2026
-- **[rcfd](https://github.com/c4ss/rcfd)**: [Roadmap: F-1240 done, F-1394 partial; F-1431 entered; the gap of F-1239](https://github.com/c4ss/rcfd/commit/dde6d19af577c264535c926aae45135120eac226) · 25 Dec 2026
+- **[rcfd](https://github.com/c4ss/rcfd)**: [ADR 1554, addendum 1: both flows of the small fan stand in time](https://github.com/c4ss/rcfd/commit/ea35e153a543492d4aa739586f04404eb6a846b7) · 26 Dec 2026
+- **[rcfd](https://github.com/c4ss/rcfd)**: [Warn that small residuals do not show the outlet error of simplec; ADR 1579 w…](https://github.com/c4ss/rcfd/commit/2bcdf8a158e25896d261e825b8175c3440195231) · 26 Dec 2026
+- **[rcfd](https://github.com/c4ss/rcfd)**: [Proposal of F-1443: base is the merged main](https://github.com/c4ss/rcfd/commit/718989a229a8aa70196e8e562e8312713a7ae624) · 26 Dec 2026
 <!-- recent:end -->
 
 <sub>Rebuilt daily from my public repos by a [GitHub Action](.github/workflows/refresh-readme.yml).</sub>
