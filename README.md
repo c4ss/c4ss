@@ -13,7 +13,7 @@ I ship production apps in Flutter and Next.js, and I'm building an open-source C
 
 ### Selected work
 
-- **[rcfd](https://github.com/c4ss/rcfd)**: clean-room finite-volume CFD with a CLI solver, sliding-mesh rotor–stator transients and an MCP server, so an AI assistant can run the simulations. Early-stage and <!-- stats:rcfd:start -->11,775 commits<!-- stats:rcfd:end --> in. [Quick start →](https://github.com/c4ss/rcfd/tree/HEAD/docs/tutorials)
+- **[rcfd](https://github.com/c4ss/rcfd)**: clean-room finite-volume CFD with a CLI solver, sliding-mesh rotor–stator transients and an MCP server, so an AI assistant can run the simulations. Early-stage and <!-- stats:rcfd:start -->12,124 commits<!-- stats:rcfd:end --> in. [Quick start →](https://github.com/c4ss/rcfd/tree/HEAD/docs/tutorials)
 
 ### Stack
 
@@ -22,9 +22,9 @@ I ship production apps in Flutter and Next.js, and I'm building an open-source C
 ### Latest
 
 <!-- recent:start -->
-- **[rcfd](https://github.com/c4ss/rcfd)**: [ADR 1554, addendum 1: both flows of the small fan stand in time](https://github.com/c4ss/rcfd/commit/ea35e153a543492d4aa739586f04404eb6a846b7) · 26 Dec 2026
-- **[rcfd](https://github.com/c4ss/rcfd)**: [Warn that small residuals do not show the outlet error of simplec; ADR 1579 w…](https://github.com/c4ss/rcfd/commit/2bcdf8a158e25896d261e825b8175c3440195231) · 26 Dec 2026
-- **[rcfd](https://github.com/c4ss/rcfd)**: [Proposal of F-1443: base is the merged main](https://github.com/c4ss/rcfd/commit/718989a229a8aa70196e8e562e8312713a7ae624) · 26 Dec 2026
+- **[rcfd](https://github.com/c4ss/rcfd)**: [F-1239, F-1436: three tests changed as the maintainer approved](https://github.com/c4ss/rcfd/commit/250e1eacccf2be2dc613b526061968d4c670aea9) · 27 Dec 2026
+- **[rcfd](https://github.com/c4ss/rcfd)**: [F-1482: the tests state what holds with and without the repair of F-1485, the…](https://github.com/c4ss/rcfd/commit/c9aa5a99847aef3702729ee3254a9b1ede3cb8c1) · 27 Dec 2026
+- **[rcfd](https://github.com/c4ss/rcfd)**: [F-1482: results, proposal (ADR 1608)](https://github.com/c4ss/rcfd/commit/866301758a14f0be7803c4afff50686bfd8ab97a) · 27 Dec 2026
 <!-- recent:end -->
 
 <sub>Rebuilt daily from my public repos by a [GitHub Action](.github/workflows/refresh-readme.yml).</sub>
