@@ -13,7 +13,7 @@ I ship production apps in Flutter and Next.js, and I'm building an open-source C
 
 ### Selected work
 
-- **[rcfd](https://github.com/c4ss/rcfd)**: clean-room finite-volume CFD with a CLI solver, sliding-mesh rotor–stator transients and an MCP server, so an AI assistant can run the simulations. Early-stage and <!-- stats:rcfd:start -->12,424 commits<!-- stats:rcfd:end --> in. [Quick start →](https://github.com/c4ss/rcfd/tree/HEAD/docs/tutorials)
+- **[rcfd](https://github.com/c4ss/rcfd)**: clean-room finite-volume CFD with a CLI solver, sliding-mesh rotor–stator transients and an MCP server, so an AI assistant can run the simulations. Early-stage and <!-- stats:rcfd:start -->12,831 commits<!-- stats:rcfd:end --> in. [Quick start →](https://github.com/c4ss/rcfd/tree/HEAD/docs/tutorials)
 
 ### Stack
 
@@ -22,9 +22,9 @@ I ship production apps in Flutter and Next.js, and I'm building an open-source C
 ### Latest
 
 <!-- recent:start -->
-- **[rcfd](https://github.com/c4ss/rcfd)**: [Iteration means: keep the collector before its window, and warn when a run en…](https://github.com/c4ss/rcfd/commit/8ed8a3fd0a283a101b8e181773cfc76d0bfbaae8) · 28 Dec 2026
-- **[rcfd](https://github.com/c4ss/rcfd)**: [ADR 1703 addendum 4: the cause of the misses of V6 and V9, and row V10](https://github.com/c4ss/rcfd/commit/0d46efc1e54719516027546754be56d9ff9b3cb1) · 28 Dec 2026
-- **[rcfd](https://github.com/c4ss/rcfd)**: [F-1570: K7 has an inlet for its turbulence and stops on a failed run; ADR 167…](https://github.com/c4ss/rcfd/commit/35e7096a771f6aae6b4138afa1cb7e764c387026) · 28 Dec 2026
+- **[rcfd](https://github.com/c4ss/rcfd)**: [Roadmap: the tests of pull requests 1559 and 1561 ran on Windows, not on Linu…](https://github.com/c4ss/rcfd/commit/457238b45f4cb1e93c373b56b176416c9ab20283) · 31 Dec 2026
+- **[rcfd](https://github.com/c4ss/rcfd)**: [Proposals taken by the roadmap of batch 40 name its commit as their base](https://github.com/c4ss/rcfd/commit/10a6b5b721634625cc66be88dc03ade3dc3f627c) · 31 Dec 2026
+- **[rcfd](https://github.com/c4ss/rcfd)**: [Roadmap: 145 new items and 54 waiting proposals (batch 40)](https://github.com/c4ss/rcfd/commit/84c1d734bd2bdc343ec762806d0439b05ddcebb0) · 31 Dec 2026
 <!-- recent:end -->
 
 <sub>Rebuilt daily from my public repos by a [GitHub Action](.github/workflows/refresh-readme.yml).</sub>
